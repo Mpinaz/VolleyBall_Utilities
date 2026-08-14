@@ -224,8 +224,8 @@ function render() {
     return;
   }
 
-  const sel = `<select onchange="mia=this.value;render()">
-    ${D.squadreGirone.map(s => `<option ${s === mia ? 'selected' : ''}>${s}</option>`).join('')}
+const sel = `<select onchange="mia=this.value;render()">
+    ${squadreGirone.map(s => `<option ${s === mia ? 'selected' : ''}>${s}</option>`).join('')}
   </select>`;
   
   if (vista === 'squadre') {
