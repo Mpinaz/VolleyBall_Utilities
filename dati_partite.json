@@ -1,5 +1,5 @@
 {
-  "aggiornato": "10/12/2026 17:05",
+  "aggiornato": "10/12/2026 17:09",
   "Girone": "Girone B",
   "squadra_preferita": "KK THUNDER",
   "squadre": [
@@ -24,36 +24,6 @@
     },
     {
       "posizione": 2,
-      "squadra": "ASD TECNO-SPORT ORSI",
-      "giocate": 0,
-      "punteggio": 0,
-      "set_vinti": 0,
-      "set_persi": 0,
-      "punti_fatti": 0,
-      "punti_subiti": 0
-    },
-    {
-      "posizione": 3,
-      "squadra": "CAM VOLLEY",
-      "giocate": 0,
-      "punteggio": 0,
-      "set_vinti": 0,
-      "set_persi": 0,
-      "punti_fatti": 0,
-      "punti_subiti": 0
-    },
-    {
-      "posizione": 4,
-      "squadra": "KK MAXIBOB",
-      "giocate": 0,
-      "punteggio": 0,
-      "set_vinti": 0,
-      "set_persi": 0,
-      "punti_fatti": 0,
-      "punti_subiti": 0
-    },
-    {
-      "posizione": 5,
       "squadra": "KK ASTRAVOLLEY",
       "giocate": 0,
       "punteggio": 0,
@@ -63,8 +33,38 @@
       "punti_subiti": 0
     },
     {
-      "posizione": 6,
+      "posizione": 3,
+      "squadra": "KK MAXIBOB",
+      "giocate": 0,
+      "punteggio": 0,
+      "set_vinti": 0,
+      "set_persi": 0,
+      "punti_fatti": 0,
+      "punti_subiti": 0
+    },
+    {
+      "posizione": 4,
+      "squadra": "CAM VOLLEY",
+      "giocate": 0,
+      "punteggio": 0,
+      "set_vinti": 0,
+      "set_persi": 0,
+      "punti_fatti": 0,
+      "punti_subiti": 0
+    },
+    {
+      "posizione": 5,
       "squadra": "PARADISE MARCONI ROMA VOLLEY",
+      "giocate": 0,
+      "punteggio": 0,
+      "set_vinti": 0,
+      "set_persi": 0,
+      "punti_fatti": 0,
+      "punti_subiti": 0
+    },
+    {
+      "posizione": 6,
+      "squadra": "ASD TECNO-SPORT ORSI",
       "giocate": 0,
       "punteggio": 0,
       "set_vinti": 0,
@@ -89,8 +89,8 @@
       "data": "10-12-2027 21:00:00",
       "casa": "ASD TECNO-SPORT ORSI",
       "ospite": "KK MAXIBOB",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -115,8 +115,8 @@
       "data": "10-12-2027 21:30:00",
       "casa": "KK ASTRAVOLLEY",
       "ospite": "CAM VOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -128,8 +128,8 @@
       "data": "16-12-2027 21:00:00",
       "casa": "CAM VOLLEY",
       "ospite": "ASD TECNO-SPORT ORSI",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -141,8 +141,8 @@
       "data": "16-12-2027 21:30:00",
       "casa": "KK MAXIBOB",
       "ospite": "PARADISE MARCONI ROMA VOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -154,8 +154,8 @@
       "data": "17-12-2027 21:30:00",
       "casa": "KK ASTRAVOLLEY",
       "ospite": "KK THUNDER",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -167,8 +167,8 @@
       "data": "14-01-2027 21:00:00",
       "casa": "ASD TECNO-SPORT ORSI",
       "ospite": "KK ASTRAVOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -180,8 +180,8 @@
       "data": "13-01-2027 21:00:00",
       "casa": "PARADISE MARCONI ROMA VOLLEY",
       "ospite": "KK THUNDER",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -193,8 +193,8 @@
       "data": "11-01-2027 21:30:00",
       "casa": "BEAT GLADIATORI",
       "ospite": "CAM VOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -206,8 +206,8 @@
       "data": "19-01-2027 21:00:00",
       "casa": "PARADISE MARCONI ROMA VOLLEY",
       "ospite": "ASD TECNO-SPORT ORSI",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -219,8 +219,8 @@
       "data": "20-01-2027 20:30:00",
       "casa": "KK THUNDER",
       "ospite": "CAM VOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -232,8 +232,8 @@
       "data": "18-01-2027 21:30:00",
       "casa": "BEAT GLADIATORI",
       "ospite": "KK MAXIBOB",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -245,8 +245,8 @@
       "data": "27-01-2027 21:00:00",
       "casa": "CAM VOLLEY",
       "ospite": "PARADISE MARCONI ROMA VOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -258,8 +258,8 @@
       "data": "28-01-2027 21:30:00",
       "casa": "KK ASTRAVOLLEY",
       "ospite": "BEAT GLADIATORI",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -271,8 +271,8 @@
       "data": "27-01-2027 21:30:00",
       "casa": "KK MAXIBOB",
       "ospite": "KK THUNDER",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -284,8 +284,8 @@
       "data": "03-02-2027 20:30:00",
       "casa": "KK THUNDER",
       "ospite": "ASD TECNO-SPORT ORSI",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -297,8 +297,8 @@
       "data": "03-02-2027 21:30:00",
       "casa": "KK MAXIBOB",
       "ospite": "KK ASTRAVOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -310,8 +310,8 @@
       "data": "01-02-2027 21:30:00",
       "casa": "BEAT GLADIATORI",
       "ospite": "PARADISE MARCONI ROMA VOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -323,8 +323,8 @@
       "data": "11-02-2027 21:00:00",
       "casa": "ASD TECNO-SPORT ORSI",
       "ospite": "BEAT GLADIATORI",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -336,8 +336,8 @@
       "data": "10-02-2027 21:00:00",
       "casa": "CAM VOLLEY",
       "ospite": "KK MAXIBOB",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
@@ -349,8 +349,8 @@
       "data": "09-02-2027 21:00:00",
       "casa": "PARADISE MARCONI ROMA VOLLEY",
       "ospite": "KK ASTRAVOLLEY",
-      "giocata": true,
-      "risultato": "nan-nan",
+      "giocata": false,
+      "risultato": null,
       "set": [
         "None",
         "None",
