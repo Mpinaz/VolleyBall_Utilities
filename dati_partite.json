@@ -39,8 +39,8 @@
       "punteggio": 3,
       "set_vinti": 3,
       "set_persi": 0,
-      "punti_fatti": 50,
-      "punti_subiti": 75
+      "punti_fatti": 75,
+      "punti_subiti": 50
     },
     {
       "posizione": 4,
@@ -59,8 +59,8 @@
       "punteggio": 0,
       "set_vinti": 0,
       "set_persi": 3,
-      "punti_fatti": 75,
-      "punti_subiti": 50
+      "punti_fatti": 50,
+      "punti_subiti": 75
     },
     {
       "posizione": 6,
