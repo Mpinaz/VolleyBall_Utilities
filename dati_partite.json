@@ -1,5 +1,5 @@
 {
-  "aggiornato": "11/12/2026 10:44",
+  "aggiornato": "11/12/2026 10:48",
   "Girone": "Girone B",
   "squadra_preferita": "KK THUNDER",
   "squadre": [
@@ -24,16 +24,6 @@
     },
     {
       "posizione": 2,
-      "squadra": "ASD TECNO-SPORT ORSI",
-      "giocate": 1,
-      "punteggio": 3,
-      "set_vinti": 3,
-      "set_persi": 0,
-      "punti_fatti": 75,
-      "punti_subiti": 60
-    },
-    {
-      "posizione": 3,
       "squadra": "CAM VOLLEY",
       "giocate": 1,
       "punteggio": 3,
@@ -41,6 +31,16 @@
       "set_persi": 0,
       "punti_fatti": 75,
       "punti_subiti": 50
+    },
+    {
+      "posizione": 3,
+      "squadra": "ASD TECNO-SPORT ORSI",
+      "giocate": 1,
+      "punteggio": 3,
+      "set_vinti": 3,
+      "set_persi": 0,
+      "punti_fatti": 75,
+      "punti_subiti": 60
     },
     {
       "posizione": 4,
@@ -54,22 +54,22 @@
     },
     {
       "posizione": 5,
-      "squadra": "KK ASTRAVOLLEY",
-      "giocate": 1,
-      "punteggio": 0,
-      "set_vinti": 0,
-      "set_persi": 3,
-      "punti_fatti": 50,
-      "punti_subiti": 75
-    },
-    {
-      "posizione": 6,
       "squadra": "KK MAXIBOB",
       "giocate": 1,
       "punteggio": 0,
       "set_vinti": 0,
       "set_persi": 3,
       "punti_fatti": 60,
+      "punti_subiti": 75
+    },
+    {
+      "posizione": 6,
+      "squadra": "KK ASTRAVOLLEY",
+      "giocate": 1,
+      "punteggio": 0,
+      "set_vinti": 0,
+      "set_persi": 3,
+      "punti_fatti": 50,
       "punti_subiti": 75
     },
     {
