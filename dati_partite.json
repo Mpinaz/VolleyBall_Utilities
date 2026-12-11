@@ -1,5 +1,5 @@
 {
-  "aggiornato": "10/12/2026 17:09",
+  "aggiornato": "11/12/2026 10:33",
   "Girone": "Girone B",
   "squadra_preferita": "KK THUNDER",
   "squadre": [
@@ -24,36 +24,26 @@
     },
     {
       "posizione": 2,
-      "squadra": "KK ASTRAVOLLEY",
-      "giocate": 0,
-      "punteggio": 0,
-      "set_vinti": 0,
+      "squadra": "ASD TECNO-SPORT ORSI",
+      "giocate": 1,
+      "punteggio": 3,
+      "set_vinti": 3,
       "set_persi": 0,
-      "punti_fatti": 0,
-      "punti_subiti": 0
+      "punti_fatti": 75,
+      "punti_subiti": 60
     },
     {
       "posizione": 3,
-      "squadra": "KK MAXIBOB",
-      "giocate": 0,
-      "punteggio": 0,
+      "squadra": "CAM VOLLEY",
+      "giocate": 1,
+      "punteggio": 3,
       "set_vinti": 0,
-      "set_persi": 0,
-      "punti_fatti": 0,
-      "punti_subiti": 0
+      "set_persi": 3,
+      "punti_fatti": 50,
+      "punti_subiti": 75
     },
     {
       "posizione": 4,
-      "squadra": "CAM VOLLEY",
-      "giocate": 0,
-      "punteggio": 0,
-      "set_vinti": 0,
-      "set_persi": 0,
-      "punti_fatti": 0,
-      "punti_subiti": 0
-    },
-    {
-      "posizione": 5,
       "squadra": "PARADISE MARCONI ROMA VOLLEY",
       "giocate": 0,
       "punteggio": 0,
@@ -63,14 +53,24 @@
       "punti_subiti": 0
     },
     {
+      "posizione": 5,
+      "squadra": "KK ASTRAVOLLEY",
+      "giocate": 1,
+      "punteggio": 0,
+      "set_vinti": 3,
+      "set_persi": 0,
+      "punti_fatti": 75,
+      "punti_subiti": 50
+    },
+    {
       "posizione": 6,
-      "squadra": "ASD TECNO-SPORT ORSI",
-      "giocate": 0,
+      "squadra": "KK MAXIBOB",
+      "giocate": 1,
       "punteggio": 0,
       "set_vinti": 0,
-      "set_persi": 0,
-      "punti_fatti": 0,
-      "punti_subiti": 0
+      "set_persi": 3,
+      "punti_fatti": 60,
+      "punti_subiti": 75
     },
     {
       "posizione": 7,
@@ -89,12 +89,12 @@
       "data": "10-12-2027 21:00:00",
       "casa": "ASD TECNO-SPORT ORSI",
       "ospite": "KK MAXIBOB",
-      "giocata": false,
-      "risultato": null,
+      "giocata": true,
+      "risultato": "3-0",
       "set": [
-        "None",
-        "None",
-        "None"
+        "25-20",
+        "25-20",
+        "25-20"
       ]
     },
     {
@@ -115,12 +115,12 @@
       "data": "10-12-2027 21:30:00",
       "casa": "KK ASTRAVOLLEY",
       "ospite": "CAM VOLLEY",
-      "giocata": false,
-      "risultato": null,
+      "giocata": true,
+      "risultato": "0-3",
       "set": [
-        "None",
-        "None",
-        "None"
+        "17-25",
+        "11-25",
+        "22-25"
       ]
     },
     {
