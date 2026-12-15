@@ -1,5 +1,5 @@
 {
-  "aggiornato": "15/12/2026 09:53",
+  "aggiornato": "15/12/2026 14:31",
   "Girone": "Girone B",
   "squadra_preferita": "KK THUNDER",
   "squadre": [
@@ -44,13 +44,13 @@
     },
     {
       "posizione": 4,
-      "squadra": "PARADISE MARCONI ROMA VOLLEY",
-      "giocate": 0,
-      "punteggio": 0,
-      "set_vinti": 0,
-      "set_persi": 0,
-      "punti_fatti": 0,
-      "punti_subiti": 0
+      "squadra": "KK MAXIBOB",
+      "giocate": 2,
+      "punteggio": 3,
+      "set_vinti": 3,
+      "set_persi": 3,
+      "punti_fatti": 120,
+      "punti_subiti": 125
     },
     {
       "posizione": 5,
@@ -64,22 +64,22 @@
     },
     {
       "posizione": 6,
+      "squadra": "PARADISE MARCONI ROMA VOLLEY",
+      "giocate": 1,
+      "punteggio": 0,
+      "set_vinti": 0,
+      "set_persi": 3,
+      "punti_fatti": 50,
+      "punti_subiti": 75
+    },
+    {
+      "posizione": 7,
       "squadra": "BEAT GLADIATORI",
       "giocate": 1,
       "punteggio": 0,
       "set_vinti": 0,
       "set_persi": 3,
       "punti_fatti": 49,
-      "punti_subiti": 75
-    },
-    {
-      "posizione": 7,
-      "squadra": "KK MAXIBOB",
-      "giocate": 1,
-      "punteggio": 0,
-      "set_vinti": 0,
-      "set_persi": 3,
-      "punti_fatti": 45,
       "punti_subiti": 75
     }
   ],
@@ -141,12 +141,12 @@
       "data": "14-12-2026 21:30:00",
       "casa": "KK MAXIBOB",
       "ospite": "PARADISE MARCONI ROMA VOLLEY",
-      "giocata": false,
-      "risultato": null,
+      "giocata": true,
+      "risultato": "3-0",
       "set": [
-        "None",
-        "None",
-        "None"
+        "25-15",
+        "25-15",
+        "25-20"
       ]
     },
     {
