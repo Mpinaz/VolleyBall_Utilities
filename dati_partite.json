@@ -1,5 +1,5 @@
 {
-  "aggiornato": "12/12/2026 17:36",
+  "aggiornato": "15/12/2026 09:53",
   "Girone": "Girone B",
   "squadra_preferita": "KK THUNDER",
   "squadre": [
@@ -125,7 +125,7 @@
     },
     {
       "id": "025",
-      "data": "16-12-2027 21:00:00",
+      "data": "01-02-2027 21:00:00",
       "casa": "CAM VOLLEY",
       "ospite": "ASD TECNO-SPORT ORSI",
       "giocata": false,
@@ -138,7 +138,7 @@
     },
     {
       "id": "026",
-      "data": "16-12-2027 21:30:00",
+      "data": "14-12-2026 21:30:00",
       "casa": "KK MAXIBOB",
       "ospite": "PARADISE MARCONI ROMA VOLLEY",
       "giocata": false,
@@ -203,7 +203,7 @@
     },
     {
       "id": "031",
-      "data": "19-01-2027 21:00:00",
+      "data": "21-01-2027 21:00:00",
       "casa": "PARADISE MARCONI ROMA VOLLEY",
       "ospite": "ASD TECNO-SPORT ORSI",
       "giocata": false,
@@ -242,7 +242,7 @@
     },
     {
       "id": "034",
-      "data": "27-01-2027 21:00:00",
+      "data": "03-02-2027 21:00:00",
       "casa": "CAM VOLLEY",
       "ospite": "PARADISE MARCONI ROMA VOLLEY",
       "giocata": false,
